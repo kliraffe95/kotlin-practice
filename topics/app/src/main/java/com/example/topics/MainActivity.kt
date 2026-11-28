@@ -85,12 +85,15 @@ fun TopicCard(topic: Topic, modifier: Modifier = Modifier) {
             Column {
                 Text(
                     text = stringResource(id = topic.name),
-                    style = MaterialTheme.typography.bodyMedium
+                    style = MaterialTheme.typography.bodyMedium,
+                    modifier = Modifier.padding(start = 16.dp, top = 16.dp, bottom = 8.dp)
+
                 )
 
                 Text(
-                    text = topic.availableCourses.toString(),
-                    style = MaterialTheme.typography.labelMedium
+                    text = topic.availableCourses.toString() + " courses",
+                    style = MaterialTheme.typography.labelMedium,
+                    modifier = Modifier.padding(start = 16.dp)
                 )
             }
 
