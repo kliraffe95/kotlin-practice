@@ -23,3 +23,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "topics"
+include(":app")
+ 
