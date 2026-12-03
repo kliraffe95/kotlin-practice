@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.sizeIn
@@ -40,30 +39,20 @@ fun SuperHeroItem(hero: Hero, modifier: Modifier = Modifier) {
                 .padding(16.dp)
                 .sizeIn(minHeight = 72.dp)
         ) {
-            SuperHeroInformation(hero.nameRes, hero.descriptionRes)
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = stringResource(hero.nameRes),
+                    style = MaterialTheme.typography.displaySmall
+                )
+                Text(
+                    text = stringResource(hero.descriptionRes),
+                    style = MaterialTheme.typography.bodyLarge
+                )
+
+            }
             Spacer(modifier = Modifier.width(16.dp))
             SuperHeroIcon(hero.imageRes)
         }
-    }
-}
-
-
-@Composable
-fun SuperHeroInformation(
-    @StringRes heroName: Int,
-    @StringRes heroDescription: Int,
-    modifier: Modifier = Modifier
-) {
-    Column(modifier = modifier.height(72.dp)) {
-        Text(
-            text = stringResource(heroName),
-            style = MaterialTheme.typography.displaySmall
-        )
-        Text(
-            text = stringResource(heroDescription),
-            style = MaterialTheme.typography.bodyLarge
-        )
-
     }
 }
 
