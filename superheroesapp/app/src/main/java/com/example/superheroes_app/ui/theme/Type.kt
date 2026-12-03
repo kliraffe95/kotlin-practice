@@ -9,7 +9,7 @@ import androidx.compose.ui.unit.sp
 import com.example.superheroes_app.R
 
 val Cabin = FontFamily(
-    Font(R.font.cabin_condensed_regular),
+    Font(R.font.cabin_condensed_regular, FontWeight.Normal),
     Font(R.font.cabin_condensed_bold, FontWeight.Bold)
 )
 
