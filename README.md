@@ -1,3 +1,3 @@
 # kotlin-practice problems
 
-Various small projects can be viewed in the different branches
+Various small practice problems in different folders aimed at building a kotlin base
