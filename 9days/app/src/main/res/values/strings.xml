@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">9days</string>
+    <string name="title">9 Days of Soundtracks</string>
+    <string name="title1">Day 1</string>
+    <string name="title2">Day 2</string>
+    <string name="title3">Day 3</string>
+    <string name="title4">Day 4</string>
+    <string name="title5">Day 5</string>
+    <string name="title6">Day 6</string>
+    <string name="title7">Day 7</string>
+    <string name="title8">Day 8</string>
+    <string name="title9">Day 9</string>
+    <string name="description1">Nier soundtrack - you love it</string>
+    <string name="description2">Gurumin soundtrack - never finished the game, but the music is bopping!</string>
+    <string name="description3">Suikoden soundtrack - never played the game, but Gregminster theme is cool</string>
+    <string name="description4">Napple Tale soundtrack - By Yoko Kanno I think, whimsy</string>
+    <string name="description5">Astral Chain soundtrack - Bangers all around</string>
+    <string name="description6">Atelier Rorona soundtrack - Never played the game, and unexpected good music too</string>
+    <string name="description7">Bravely Default soundtrack - Kind of a classic </string>
+    <string name="description8">Lost Odyssey soundtrack - Someone you know really like this</string>
+    <string name="description9">Shadow Hearts soundtrack - A blast from the past</string>
 </resources>
